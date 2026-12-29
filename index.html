@@ -1,11 +1,84 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Title? No.</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tan Khoi — tankhoitv.dev</title>
+  <meta name="description" content="Personal site of Tan Khoi — notes, links, and small experiments.">
+  <meta property="og:title" content="Tan Khoi — tankhoitv.dev">
+  <meta property="og:description" content="Personal site of Tan Khoi — notes, links, and small experiments.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tankhoitv.dev/">
+  <link rel="canonical" href="https://tankhoitv.dev/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <script>try { var t = localStorage.getItem("theme"); if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch {}</script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/theme.js" defer></script>
 </head>
 <body>
-    Placeholder, cupholder.
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <main id="main" class="wrap">
+    <section class="profile-card" aria-labelledby="profile-name">
+      <div class="avatar" aria-hidden="true">TK</div>
+      <div class="profile-body">
+        <div class="profile-heading">
+          <h1 id="profile-name">Tan Khoi <span class="handle">@TanKhoiTV</span></h1>
+          <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+            <span class="theme-icon" aria-hidden="true">
+              <span class="moon">☾</span>
+              <span class="sun">☀</span>
+            </span>
+          </button>
+        </div>
+        <p class="bio">Placeholder bio — one or two lines about who I am and what this page is for.</p>
+        <ul class="links">
+          <li><a href="https://github.com/TanKhoiTV" rel="me">GitHub</a></li>
+          <li><a href="/about/">About</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="timeline" aria-labelledby="timeline-title">
+      <h2 class="section-title" id="timeline-title">Timeline</h2>
+      <ol class="entries">
+        <li class="entry">
+          <div class="entry-meta">
+            <time datetime="2026-12-29">29 Dec 2026</time>
+            <span class="badge" data-kind="note">note</span>
+          </div>
+          <p>Placeholder entry — the real timeline (notes, links, photos, milestones) will render here.</p>
+        </li>
+        <li class="entry">
+          <div class="entry-meta">
+            <time datetime="2026-12-28">28 Dec 2026</time>
+            <span class="badge" data-kind="link">link</span>
+          </div>
+          <p><a class="entry-link" href="https://example.com/">Example link</a> — placeholder for something worth passing on.</p>
+        </li>
+        <li class="entry">
+          <div class="entry-meta">
+            <time datetime="2026-12-27">27 Dec 2026</time>
+            <span class="badge" data-kind="image">image</span>
+          </div>
+          <figure class="entry-figure">
+            <img src="/assets/img/placeholder.svg" alt="Placeholder illustration" width="640" height="320" loading="lazy">
+            <figcaption>Placeholder image — swapped for a real photo later.</figcaption>
+          </figure>
+        </li>
+        <li class="entry">
+          <div class="entry-meta">
+            <time datetime="2026-12-20">20 Dec 2026</time>
+            <span class="badge" data-kind="milestone">milestone</span>
+          </div>
+          <p>The site went live on <a href="/">tankhoitv.dev</a>.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p>© 2026 Tan Khoi · All rights reserved</p>
+  </footer>
 </body>
 </html>
